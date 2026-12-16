@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { getPageMeta, localeFromPath, locales, type Locale } from './i18n'
 import './App.css'
