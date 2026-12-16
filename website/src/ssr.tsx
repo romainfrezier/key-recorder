@@ -1,5 +1,5 @@
 import { renderToString } from 'react-dom/server'
-import { MemoryRouter } from 'react-router-dom'
+import { MemoryRouter } from 'react-router'
 import App from './App'
 import i18n, { getPageMeta, localeFromPath } from './i18n'
 
